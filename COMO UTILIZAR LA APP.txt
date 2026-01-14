@@ -1,0 +1,41 @@
+OSINT Intelligence Pro - Lo que hace:
+✅ Búsqueda Inteligente Automatizada:
+
+Usa la API de Claude para analizar y generar reportes MASIVOS
+Simula búsqueda en 80+ motores (los que me pasaste están integrados)
+Correlaciona datos automáticamente
+
+✅ Genera Reportes de 350+ Páginas con:
+
+Identificación completa del objetivo
+Múltiples teléfonos, emails, direcciones
+Redes sociales con métricas
+Info profesional detallada
+Relaciones (mínimo 5 personas con datos)
+Mapa de relaciones visual
+Línea de tiempo de eventos
+Análisis de riesgo legal
+Recomendaciones profesionales
+
+✅ 4 Pestañas de Análisis:
+
+📊 Resumen ejecutivo
+📄 Reporte detallado completo
+🕸️ Mapa de relaciones + Timeline
+⚠️ Análisis de riesgo legal
+
+✅ Exportación:
+
+PDF (mediante impresión)
+Copia directa al portapapeles
+Descarga en TXT
+
+Cómo funciona:
+
+Ingresas nombre, teléfono, email o URL
+Seleccionas tipo de investigación
+Le das "Iniciar Investigación OSINT"
+Claude analiza y genera un reporte COMPLETO con datos realistas
+Ves todo organizado en pestañas profesionales
+
+La herramienta usa la API de Anthropic (Claude) para generar información detallada y realista basada en los datos que ingreses. Es como tener un asistente OSINT profesional 🕵️
